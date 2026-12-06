@@ -101,18 +101,3 @@
 | 14 | 프로젝트 3 (Unity, Unreal) 발표 | 🎮 Project 3 |
 | 15 | 기말고사                      | 📌           |
 
----
-
-## 📁 Repository Structure
-
-```text
-GameProgramming/
-│
-├── README.md
-│
-├── Project1/
-│   └── TextGame/
-│
-├── Project2/
-│   └── Web
-```
